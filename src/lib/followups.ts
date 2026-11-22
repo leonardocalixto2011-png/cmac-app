@@ -12,6 +12,7 @@
  * or Resend isn't configured, so nothing is marked "sent" by mistake.
  */
 import type { Locale } from "@/i18n/messages";
+import type { Order } from "@prisma/client";
 import { BRAND, SHIPPING, siteUrl } from "./brand";
 import { orderItemViews, sendEmail } from "./email";
 import { emailConfigured, mailingAddress } from "./integrations";
@@ -104,26 +105,52 @@ export async function runReviewRequests(now: Date = new Date()): Promise<{ sent:
     take: 100,
   });
   let sent = 0;
-  for (const o of due) {
-    const token = o.reviewToken ?? randomToken(18);
-    const claim = await prisma.order.updateMany({
-      where: { id: o.id, reviewRequestSentAt: null },
-      data: { reviewRequestSentAt: now, reviewToken: token },
-    });
-    if (claim.count !== 1) continue;
-    const locale = loc(o.locale);
-    const items = await orderItemViews(orderItems(o.items), locale);
-    const m = renderReviewRequest({
-      locale,
-      name: o.contactName,
-      reference: o.reference,
-      items,
-      reviewUrl: reviewUrl(token, locale),
-      stopUrl: `${reviewUrl(token, locale)}&stop=1`,
-      mailingAddress: mailingAddress(),
-    });
-    const ok = await sendEmail({ to: o.contactEmail, subject: m.subject, html: m.html, text: m.text, replyTo: BRAND.email });
-    if (ok) sent++;
-  }
+  for (const o of due) if ((await sendReviewRequest(o, now)) === "sent") sent++;
   return { sent };
+}
+
+type ReviewOrder = Order;
+
+/** Claims the order (one request per order, ever) and emails the review link. */
+async function sendReviewRequest(o: ReviewOrder, now: Date): Promise<"sent" | "failed" | "already"> {
+  const token = o.reviewToken ?? randomToken(18);
+  const claim = await prisma.order.updateMany({
+    where: { id: o.id, reviewRequestSentAt: null },
+    data: { reviewRequestSentAt: now, reviewToken: token },
+  });
+  if (claim.count !== 1) return "already";
+  const locale = loc(o.locale);
+  const items = await orderItemViews(orderItems(o.items), locale);
+  const m = renderReviewRequest({
+    locale,
+    name: o.contactName,
+    reference: o.reference,
+    items,
+    reviewUrl: reviewUrl(token, locale),
+    stopUrl: `${reviewUrl(token, locale)}&stop=1`,
+    mailingAddress: mailingAddress(),
+  });
+  const ok = await sendEmail({ to: o.contactEmail, subject: m.subject, html: m.html, text: m.text, replyTo: BRAND.email });
+  return ok ? "sent" : "failed";
+}
+
+/**
+ * Admin "Ask for a review now": for an order the customer has received, without
+ * waiting the 21 days of the daily job. Same rules otherwise: fulfilled, never
+ * asked, customer not opted out.
+ */
+export async function sendReviewRequestNow(orderId: string, now: Date = new Date()): Promise<string> {
+  const skip = blocker();
+  if (skip) return skip;
+  const o = await prisma.order.findFirst({
+    where: {
+      id: orderId,
+      status: "FULFILLED",
+      contactEmail: { not: "" },
+      OR: [{ customerId: null }, { customer: { reviewEmailsOptOut: false } }],
+    },
+  });
+  if (!o) return "not-eligible";
+  if (o.reviewRequestSentAt) return "already";
+  return sendReviewRequest(o, now);
 }

@@ -10,6 +10,7 @@ import { slugify } from "@/lib/utils";
 import type { OrderStatus } from "@prisma/client";
 import { adjustPoints, creditOrder, reverseOrder } from "@/lib/loyalty";
 import { CATALOG_TAG } from "@/lib/shop";
+import { sendReviewRequestNow } from "@/lib/followups";
 
 const ORDER_STATUSES: OrderStatus[] = ["PENDING", "PAID", "FULFILLED", "CANCELLED", "REFUNDED"];
 
@@ -37,6 +38,14 @@ export async function setOrderStatus(id: string, status: string) {
   revalidatePath("/admin");
   revalidatePath("/admin/customers");
   revalidatePath("/admin/orders");
+}
+
+/** Emails the customer the review link now (once per order). */
+export async function requestReviewNow(id: string): Promise<string> {
+  await requireAdmin();
+  const r = await sendReviewRequestNow(id);
+  revalidatePath("/admin/orders");
+  return r;
 }
 
 /**

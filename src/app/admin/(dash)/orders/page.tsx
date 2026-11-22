@@ -3,7 +3,7 @@ import { adminListOrders } from "@/lib/admin";
 import { fmtDateTime } from "@/lib/fmt";
 import { formatMoneyFromCents, cn } from "@/lib/utils";
 import { orderItems, fulfilmentNotes, shippingLines } from "@/lib/shop";
-import { OrderStatusControl, FulfilForm, ORDER_LABEL } from "@/components/admin/ui";
+import { OrderStatusControl, FulfilForm, ReviewRequestButton, ORDER_LABEL } from "@/components/admin/ui";
 
 export const dynamic = "force-dynamic";
 
@@ -122,6 +122,9 @@ export default async function AdminOrders({ searchParams }: { searchParams: Prom
                         supplierOrderId: o.supplierOrderId ?? "",
                       }}
                     />
+                  )}
+                  {o.status === "FULFILLED" && (
+                    <ReviewRequestButton id={o.id} sentAt={o.reviewRequestSentAt ? fmtDateTime(o.reviewRequestSentAt, "en") : null} />
                   )}
                 </div>
               </li>

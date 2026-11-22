@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, useTransition } from "react";
-import { setOrderStatus, fulfilOrder } from "@/app/admin/actions";
+import { setOrderStatus, fulfilOrder, requestReviewNow } from "@/app/admin/actions";
 import { cn } from "@/lib/utils";
 
 export const ORDER_LABEL: Record<string, string> = {
@@ -102,5 +102,26 @@ export function FulfilForm({
         {msg && <span className="text-[0.8rem] text-ink-soft">{msg}</span>}
       </div>
     </form>
+  );
+}
+
+export function ReviewRequestButton({ id, sentAt }: { id: string; sentAt: string | null }) {
+  const [msg, setMsg] = useState<string | null>(sentAt ? `Review asked ${sentAt}` : null);
+  const [pending, start] = useTransition();
+  if (msg) return <span className="text-[0.78rem] text-ink-faint">{msg}</span>;
+  return (
+    <button
+      type="button"
+      disabled={pending}
+      className="text-[0.8rem] text-terra underline"
+      onClick={() =>
+        start(async () => {
+          const r = await requestReviewNow(id);
+          setMsg(r === "sent" ? "Review request sent ✓" : r === "already" ? "Already asked" : `Not sent: ${r}`);
+        })
+      }
+    >
+      {pending ? "…" : "Delivered? Ask for a review now"}
+    </button>
   );
 }
