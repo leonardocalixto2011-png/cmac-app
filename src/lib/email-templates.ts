@@ -378,7 +378,7 @@ function pickupBlock(o: OrderView): Block {
         line: `Vous avez choisi le ramassage à ${PICKUP.cityFr} : aucuns frais de livraison, on se donne rendez-vous.`,
         when: PICKUP.localStock
           ? "Votre commande est déjà sur place : on vous écrit d'ici 48 h pour convenir de l'heure et de l'endroit."
-          : "On vous écrit dès que votre commande arrive chez nous pour convenir de l'heure et de l'endroit. Le délai reste celui d'une livraison : 2 à 4 semaines.",
+          : "On vous écrit dès que votre commande arrive chez nous pour convenir de l'heure et de l'endroit. Le délai reste celui d'une livraison : 2 à 3 semaines.",
         where: `Secteur : ${PICKUP.areaFr}. Si ça ne vous convient plus, répondez à ce courriel et on l'expédie par la poste, sans frais supplémentaires.`,
       }
     : {
@@ -386,7 +386,7 @@ function pickupBlock(o: OrderView): Block {
         line: `You chose to collect this order in ${PICKUP.cityEn}: no shipping fee, we arrange a time together.`,
         when: PICKUP.localStock
           ? "Your order is already here: we'll write within 48 hours to agree on a time and a place."
-          : "We'll write as soon as your order reaches us to agree on a time and a place. The wait is the same as a delivery: 2 to 4 weeks.",
+          : "We'll write as soon as your order reaches us to agree on a time and a place. The wait is the same as a delivery: 2 to 3 weeks.",
         where: `Area: ${PICKUP.areaEn}. If that no longer suits you, reply to this email and we'll mail it instead, at no extra cost.`,
       };
   return {

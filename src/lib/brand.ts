@@ -37,12 +37,12 @@ export const SHIPPING = {
    * consolidated into one parcel. Keep Merchant Center handling time in sync (feed.ts).
    */
   processingDays: { min: 3, max: 5 },
-  /** Carrier transit after processing (CJPacket, China → Canada), business days. */
-  deliveryBusinessDays: { min: 7, max: 15 },
+  /** Carrier transit after processing (AliExpress/CJ, China → Canada), business days. */
+  deliveryBusinessDays: { min: 5, max: 10 },
   /** Rounded carrier transit once shipped (CJPacket from China). */
-  deliveryWeeks: { min: 1, max: 3 },
-  /** Rounded order-to-door estimate (processing + transit = 10–20 business days). */
-  totalWeeks: { min: 2, max: 4 },
+  deliveryWeeks: { min: 1, max: 2 },
+  /** Rounded order-to-door estimate (processing + transit = 8–15 business days; first real order took 9 days, Nov 2026). */
+  totalWeeks: { min: 2, max: 3 },
 } as const;
 
 export const POLICY = {

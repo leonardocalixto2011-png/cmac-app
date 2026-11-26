@@ -41,16 +41,15 @@ export const PROMOS: Promo[] = [
     startsAt: "2026-11-01T04:00:00Z",
     endsAt: "2026-11-20T05:00:00Z",
     href: "/collections/christmas",
-    en: { label: "Christmas 2026", detail: "Order by November 26 for delivery before Christmas", cta: "See the boxes" },
-    fr: { label: "Noël 2026", detail: "Commandez d'ici le 26 novembre pour une livraison avant Noël", cta: "Voir les coffrets" },
+    en: { label: "Christmas 2026", detail: "Order by December 3 for delivery before Christmas", cta: "See the boxes" },
+    fr: { label: "Noël 2026", detail: "Commandez d'ici le 3 décembre pour une livraison avant Noël", cta: "Voir les coffrets" },
   },
   {
     // A week, not a day: Black Friday itself (Nov 27) falls after the Christmas cutoff
-    // (Nov 26, from a 2-4 week delivery), so a one-day sale would have discounted
+    // (Dec 3, from a 2-3 week delivery), so a one-day sale would have discounted
     // exactly the orders that can no longer arrive in time. Starting Nov 20 gives a
     // week where the discount and a Christmas delivery overlap, and the bar says so.
-    // Two entries, one code: the bar must stop promising Christmas the moment the
-    // cutoff passes. BF20 is created once in Stripe (ensureSeasonalCodes skips a code
+    // Two entries, one code (kept from when the cutoff was Nov 26; both now say Christmas is OK). BF20 is created once in Stripe (ensureSeasonalCodes skips a code
     // that exists) and expires with the later entry, on Dec 2.
     id: "black-friday-week-2026",
     code: "BF20",
@@ -60,12 +59,12 @@ export const PROMOS: Promo[] = [
     href: "/collections/christmas",
     en: {
       label: "Black Friday week",
-      detail: "20% off every gift set with code BF20. Order by Nov 26 for delivery before Christmas",
+      detail: "20% off every gift set with code BF20. Order by Dec 3 for delivery before Christmas",
       cta: "See the sets",
     },
     fr: {
       label: "Semaine du Vendredi fou",
-      detail: "20 % de rabais sur tous les coffrets avec le code BF20. Commandez avant le 26 novembre pour Noël",
+      detail: "20 % de rabais sur tous les coffrets avec le code BF20. Commandez avant le 3 décembre pour Noël",
       cta: "Voir les coffrets",
     },
   },
@@ -78,14 +77,26 @@ export const PROMOS: Promo[] = [
     href: "/collections/christmas",
     en: {
       label: "Black Friday",
-      detail: "20% off every gift set with code BF20. Delivery before Christmas is no longer guaranteed",
+      detail: "20% off every gift set with code BF20, until Dec 1. Still in time for Christmas",
       cta: "See the sets",
     },
     fr: {
       label: "Vendredi fou",
-      detail: "20 % de rabais sur tous les coffrets avec le code BF20. Livraison avant Noël non garantie",
+      detail: "20 % de rabais sur tous les coffrets avec le code BF20, jusqu'au 1er décembre. Encore à temps pour Noël",
       cta: "Voir les coffrets",
     },
+  },
+  {
+    // Nov 2026: the cutoff moved from Nov 26 to Dec 3 (first real order: 9 days door
+    // to door), so BF20 ends before the cutoff and two days remain after it.
+    id: "christmas-last-days-2026",
+    code: null,
+    percentOff: 0,
+    startsAt: "2026-12-02T05:00:00Z",
+    endsAt: "2026-12-04T05:00:00Z",
+    href: "/collections/christmas",
+    en: { label: "Last days for Christmas", detail: "Order by December 3 for delivery before Christmas", cta: "See the boxes" },
+    fr: { label: "Derniers jours pour Noël", detail: "Commandez d'ici le 3 décembre pour une livraison avant Noël", cta: "Voir les coffrets" },
   },
   {
     // Still gift shoppers on the site, and we would rather say it than let them find out.
@@ -93,11 +104,11 @@ export const PROMOS: Promo[] = [
     id: "christmas-late-2026",
     code: null,
     percentOff: 0,
-    startsAt: "2026-12-02T05:00:00Z",
+    startsAt: "2026-12-04T05:00:00Z",
     endsAt: "2026-12-26T05:00:00Z",
     href: "/gift-card",
-    en: { label: "Christmas", detail: "Parcels may arrive after Christmas: delivery takes 2 to 4 weeks. A gift card arrives by email", cta: "See the gift card" },
-    fr: { label: "Noël", detail: "Les colis pourraient arriver après Noël : la livraison prend 2 à 4 semaines. La carte-cadeau, elle, arrive par courriel", cta: "Voir la carte-cadeau" },
+    en: { label: "Christmas", detail: "Parcels may arrive after Christmas: delivery takes 2 to 3 weeks. A gift card arrives by email", cta: "See the gift card" },
+    fr: { label: "Noël", detail: "Les colis pourraient arriver après Noël : la livraison prend 2 à 3 semaines. La carte-cadeau, elle, arrive par courriel", cta: "Voir la carte-cadeau" },
   },
   {
     id: "boxing-day-2026",

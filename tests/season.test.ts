@@ -12,8 +12,8 @@ describe("christmasPhase", () => {
   });
 
   it("still takes orders for Christmas on the last day, then says it can't promise", () => {
-    expect(christmasPhase(new Date(2026, 10, 26, 18))).toBe("order");
-    expect(christmasPhase(new Date(2026, 10, 27, 1))).toBe("late");
+    expect(christmasPhase(new Date(2026, 11, 3, 18))).toBe("order");
+    expect(christmasPhase(new Date(2026, 11, 4, 1))).toBe("late");
   });
 
   it("switches off the day after Christmas", () => {
@@ -24,13 +24,13 @@ describe("christmasPhase", () => {
 
 describe("the order date", () => {
   it("names the day the campaign bars name", () => {
-    expect(christmasOrderDay("en", new Date("2026-11-02T12:00:00Z"))).toBe("November 26");
-    expect(christmasOrderDay("fr", new Date("2026-11-02T12:00:00Z"))).toBe("26 novembre");
+    expect(christmasOrderDay("en", new Date("2026-11-02T12:00:00Z"))).toBe("December 3");
+    expect(christmasOrderDay("fr", new Date("2026-11-02T12:00:00Z"))).toBe("3 décembre");
   });
 
   it("counts until the end of that day", () => {
-    expect(holidayCutoff(new Date(2026, 10, 26, 23, 30))).not.toBeNull();
-    expect(holidayCutoff(new Date(2026, 10, 27, 0, 30))).toBeNull();
+    expect(holidayCutoff(new Date(2026, 11, 3, 23, 30))).not.toBeNull();
+    expect(holidayCutoff(new Date(2026, 11, 4, 0, 30))).toBeNull();
   });
 });
 
@@ -41,6 +41,7 @@ describe("the campaign bar through the season", () => {
     expect(at("2026-11-02T12:00:00Z")).toBe("christmas-order-by-2026");
     expect(at("2026-11-21T12:00:00Z")).toBe("black-friday-week-2026");
     expect(at("2026-11-28T12:00:00Z")).toBe("black-friday-2026");
+    expect(at("2026-12-03T12:00:00Z")).toBe("christmas-last-days-2026");
     expect(at("2026-12-10T12:00:00Z")).toBe("christmas-late-2026");
     expect(at("2026-12-27T12:00:00Z")).toBe("boxing-day-2026");
     expect(at("2027-01-10T12:00:00Z")).toBe("new-year-2027");

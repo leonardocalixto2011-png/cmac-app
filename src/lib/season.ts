@@ -23,7 +23,7 @@ export function christmasPhase(now: Date = seasonNow()): ChristmasPhase | null {
   return holidayCutoff(now) ? "order" : "late";
 }
 
-/** "November 26" / "26 novembre". */
+/** "December 3" / "3 décembre". */
 export function christmasOrderDay(locale: Locale, now: Date = seasonNow()): string {
   return lastChristmasOrderDay(now.getFullYear()).toLocaleDateString(locale === "fr" ? "fr-CA" : "en-CA", { month: "long", day: "numeric" });
 }

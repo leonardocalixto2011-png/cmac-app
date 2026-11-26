@@ -60,8 +60,8 @@ export function PriceProof({ products, locale }: { products: ProductView[]; loca
           </h2>
           <p className="mt-3 text-[1rem] leading-relaxed text-ink-soft" data-reveal style={{ "--d": "140ms" } as React.CSSProperties}>
             {fr
-              ? "On vend en direct, sans commission de place de marché. C'est toute la raison de l'écart, et la contrepartie est dite : 2 à 4 semaines de livraison."
-              : "We sell direct, with no marketplace commission. That is the whole reason for the gap, and the trade-off is stated: 2 to 4 weeks for delivery."}
+              ? "On vend en direct, sans commission de place de marché. C'est toute la raison de l'écart, et la contrepartie est dite : 2 à 3 semaines de livraison."
+              : "We sell direct, with no marketplace commission. That is the whole reason for the gap, and the trade-off is stated: 2 to 3 weeks for delivery."}
           </p>
         </div>
 

@@ -177,6 +177,19 @@ const PRICE_REVIEW: [string, number, number][] = [
  * Copy fixes that must reach an existing row. Applied only while the row still
  * holds the exact previous text, so anything edited in /admin is left alone.
  */
+const DELIVERY_FIXES: [string, string][] = [
+  ["2–4 weeks", "2–3 weeks"],
+  ["2 to 4 weeks", "2 to 3 weeks"],
+  ["2 à 4 semaines", "2 à 3 semaines"],
+  ["7 to 15 business days", "5 to 10 business days"],
+  ["7 à 15 jours ouvrables", "5 à 10 jours ouvrables"],
+  ["November 26", "December 3"],
+  ["26 novembre", "3 décembre"],
+];
+function fixDelivery<T extends string | null | undefined>(s: T): T {
+  return (s == null ? s : DELIVERY_FIXES.reduce((acc, [from, to]) => acc.split(from).join(to), s as string)) as T;
+}
+
 const COPY_REVIEW: Record<string, { en: string; fr: string }> = {
   // 2026-10-04: an outside audit pointed out that the site promises "honest specs"
   // and the mask page gave none; the page now states what the CJ listing supports.
@@ -1543,8 +1556,8 @@ const PARCELS_FR = "Tout est commandé et expédié ensemble, normalement en un 
 const hygieneEn = (items: string) => `Hygiene items (${items}) are returnable only if unopened.`;
 const hygieneFr = (items: string) => `Articles d'hygiène (${items}) : retours acceptés seulement s'ils sont non ouverts.`;
 
-const XMAS_EN = "Christmas edition: order by November 26 for delivery before the 24th (2–4 weeks door to door). On sale until December 20, or while the colours last.";
-const XMAS_FR = "Édition de Noël : commandez avant le 26 novembre pour une livraison avant le 24 (2 à 4 semaines porte à porte). En vente jusqu'au 20 décembre, ou jusqu'à épuisement des couleurs.";
+const XMAS_EN = "Christmas edition: order by December 3 for delivery before the 24th (2–3 weeks door to door). On sale until December 20, or while the colours last.";
+const XMAS_FR = "Édition de Noël : commandez avant le 3 décembre pour une livraison avant le 24 (2 à 3 semaines porte à porte). En vente jusqu'au 20 décembre, ou jusqu'à épuisement des couleurs.";
 const COLOURS_EN = "Colours picked by us to suit the box; the photos show each piece in its standard colour, so the shades you receive may differ.";
 const COLOURS_FR = "Couleurs choisies par nous pour s'agencer au coffret ; les photos montrent chaque pièce dans sa couleur standard, les teintes reçues peuvent différer.";
 
@@ -2441,6 +2454,14 @@ async function seedSets(reset: boolean) {
         update.descriptionFr = fr;
         notes.push("copy FR");
       }
+      // Delivery promise / Christmas cutoff correction (2026-11-26), see DELIVERY_FIXES.
+      const curEn = (update.descriptionEn as string | undefined) ?? existing.descriptionEn;
+      const curFr = (update.descriptionFr as string | undefined) ?? existing.descriptionFr;
+      if (fixDelivery(curEn) !== curEn || fixDelivery(curFr) !== curFr) {
+        update.descriptionEn = fixDelivery(curEn);
+        update.descriptionFr = fixDelivery(curFr);
+        notes.push("delivery promise updated");
+      }
     }
     // Images derived from components: refresh while they are still untouched CJ photos.
     const oldImages = existing.images;
@@ -2523,6 +2544,16 @@ async function main() {
       update.descriptionEn = p.descriptionEn;
       update.descriptionFr = p.descriptionFr;
       notes.push("copy updated (copy review)");
+    }
+    // 2026-11-26: delivery promise tightened (first real order: 9 days door to door) and
+    // the Christmas cutoff moved Nov 26 → Dec 3. A factual correction, so it also applies
+    // to text edited in /admin: only these exact phrases change.
+    const curEn = (update.descriptionEn as string | null | undefined) ?? existing.descriptionEn;
+    const curFr = (update.descriptionFr as string | null | undefined) ?? existing.descriptionFr;
+    if (fixDelivery(curEn) !== curEn || fixDelivery(curFr) !== curFr) {
+      update.descriptionEn = fixDelivery(curEn);
+      update.descriptionFr = fixDelivery(curFr);
+      notes.push("delivery promise updated");
     }
     if (INVENTED_COMPARE_AT[p.slug] != null && existing.compareAtCents === INVENTED_COMPARE_AT[p.slug]) {
       update.compareAtCents = null;

@@ -35,7 +35,7 @@ export const JOURNAL: Record<Locale, Article[]> = {
       updated: "2026-09-24",
       title: "When to order beauty gifts in Canada so they arrive before Christmas",
       answer:
-        "For a shop that ships from an overseas warehouse, order by late November. At CMAC Beauty the last safe date is shown on the homepage banner and is calculated from our longest estimate (3–5 business days of processing plus 7–15 business days in transit, about 2–4 weeks in total).",
+        "For a shop that ships from an overseas warehouse, order by early December. At CMAC Beauty the last safe date is shown on the homepage banner and is calculated from our longest estimate (3–5 business days of processing plus 5–10 business days in transit, about 2–3 weeks in total).",
       intro:
         "Every December, the same thing happens: the gift was perfect, the delivery was late. Here is how to work backwards from December 24 instead of hoping.",
       blocks: [
@@ -44,7 +44,7 @@ export const JOURNAL: Record<Locale, Article[]> = {
           table: {
             head: ["Where it ships from", "Realistic transit", "Order by"],
             rows: [
-              ["Overseas warehouse (most online beauty tools, including ours)", "2–4 weeks door to door", "Late November"],
+              ["Overseas warehouse (most online beauty tools, including ours)", "2–3 weeks door to door", "Early December"],
               ["Canadian warehouse, standard post", "3–8 business days", "Around December 12–15"],
               ["Canadian warehouse, express", "1–3 business days", "Around December 19–20"],
             ],
@@ -109,7 +109,7 @@ export const JOURNAL: Record<Locale, Article[]> = {
           p: [
             "Competitor prices above were checked on Amazon.ca on September 28, 2026, on the search “led red light therapy face mask”. Prices move, so treat them as a snapshot and check before you buy.",
             "We are not cheaper because the device is worse. We are cheaper because of where it is sold. A seller on a marketplace pays roughly 15% commission in beauty, plus fulfilment per unit, plus advertising to stay visible at all: around a third of the price is gone before any margin. We pay card processing and ship direct, so the same class of device lands at $59.99 and we still make a healthy margin on it. That is the whole trick, and there isn't a second one.",
-            "The trade-off is honest and it is delivery. Ours takes about 2 to 4 weeks because it ships from the supplier's warehouse, not from a Canadian one. If you need it this week, pay the marketplace premium — that is what it buys.",
+            "The trade-off is honest and it is delivery. Ours takes about 2 to 3 weeks because it ships from the supplier's warehouse, not from a Canadian one. If you need it this week, pay the marketplace premium — that is what it buys.",
           ],
         },
         {
@@ -275,7 +275,7 @@ export const JOURNAL: Record<Locale, Article[]> = {
         {
           h: "Ordering in time",
           p: [
-            `Plan about ${SHIPPING.totalWeeks.min} to ${SHIPPING.totalWeeks.max} weeks from order to delivery in Canada. For Christmas, that means ordering by late November; the exact date is shown on our homepage banner in the fall.`,
+            `Plan about ${SHIPPING.totalWeeks.min} to ${SHIPPING.totalWeeks.max} weeks from order to delivery in Canada. For Christmas, that means ordering by early December; the exact date is shown on our homepage banner in the fall.`,
           ],
         },
       ],
@@ -327,7 +327,7 @@ export const JOURNAL: Record<Locale, Article[]> = {
         {
           h: "Where we stand, since you are on our site",
           p: [
-            "We are a small shop in L'Assomption, Québec. Our LED mask is $59.99, and on September 28, 2026 the cheapest full-face mask on the first page of Amazon.ca was $89.99, with most listings between $129.99 and $169.99. We are cheaper because of the route, not the hardware, and the honest trade-off is delivery: ours takes about 2 to 4 weeks because it ships from the supplier's warehouse.",
+            "We are a small shop in L'Assomption, Québec. Our LED mask is $59.99, and on September 28, 2026 the cheapest full-face mask on the first page of Amazon.ca was $89.99, with most listings between $129.99 and $169.99. We are cheaper because of the route, not the hardware, and the honest trade-off is delivery: ours takes about 2 to 3 weeks because it ships from the supplier's warehouse.",
             "We also do not have hundreds of reviews, because only verified buyers can leave one and we are new. You are allowed to hold that against us. We would rather say it than buy them.",
           ],
         },
@@ -357,7 +357,7 @@ export const JOURNAL: Record<Locale, Article[]> = {
       updated: "2026-09-29",
       title: "Beauty gifts under $25 and under $50 in Canada, for the office gift exchange",
       answer:
-        `For a Canadian gift exchange, $25 buys one useful beauty tool (at CMAC Beauty, a facial ice roller at $14.99, a satin bonnet at $16.99 or a heatless curling set at $24.99) and $50 buys a complete boxed gift, such as the Cozy Night Box at $41.99 or the Silky Hair Box at $45.99. Order by November 26 for delivery before Christmas, and put the whole exchange in one order: shipping is free from ${FREE_EN}.`,
+        `For a Canadian gift exchange, $25 buys one useful beauty tool (at CMAC Beauty, a facial ice roller at $14.99, a satin bonnet at $16.99 or a heatless curling set at $24.99) and $50 buys a complete boxed gift, such as the Cozy Night Box at $41.99 or the Silky Hair Box at $45.99. Order by December 3 for delivery before Christmas, and put the whole exchange in one order: shipping is free from ${FREE_EN}.`,
       intro:
         "The office exchange comes with a budget, a deadline and a colleague whose skin type you don't know. Tools solve the last one: no shade to match, no scent to dislike, no ingredient to react to. Here is what each budget actually buys, with prices checked on September 29, 2026.",
       blocks: [
@@ -401,7 +401,7 @@ export const JOURNAL: Record<Locale, Article[]> = {
         {
           h: "The deadline",
           p: [
-            "Our parcels take about 2 to 4 weeks door to door, because they ship from the supplier's warehouse. The last safe day to order for Christmas is November 26. After that we can't promise the 24th, and we won't pretend to.",
+            "Our parcels take about 2 to 3 weeks door to door, because they ship from the supplier's warehouse. The last safe day to order for Christmas is December 3. After that we can't promise the 24th, and we won't pretend to.",
           ],
         },
       ],
@@ -532,7 +532,7 @@ export const JOURNAL: Record<Locale, Article[]> = {
       updated: "2026-09-29",
       title: "Black Friday 2026 in Canada: what arrives before Christmas, and how to spot a fake discount",
       answer:
-        "At CMAC Beauty, Black Friday week runs November 20 to December 1, 2026: 20% off every gift set with code BF20. Orders placed by November 26 are expected before Christmas, since delivery takes 2 to 4 weeks; from November 27 the discount continues but Christmas delivery is no longer guaranteed. Boxing Week runs December 26 to January 4, with 25% off sets using code BOXING25.",
+        "At CMAC Beauty, Black Friday week runs November 20 to December 1, 2026: 20% off every gift set with code BF20. The whole week falls before our Christmas cutoff of December 3 (delivery takes 2 to 3 weeks), so every BF20 order is expected before Christmas. Boxing Week runs December 26 to January 4, with 25% off sets using code BOXING25.",
       intro:
         "Black Friday is the busiest week of the year for staged discounts and for gifts that arrive on December 28. Here is our calendar with the delivery arithmetic already done, and the checks that separate a real discount from a dressed-up one.",
       blocks: [
@@ -542,8 +542,9 @@ export const JOURNAL: Record<Locale, Article[]> = {
             head: ["Dates", "What", "Before Christmas?"],
             rows: [
               ["Until November 19", `Regular prices, free shipping from ${FREE_EN}`, "Yes"],
-              ["November 20 to 26", "Black Friday week: 20% off every gift set with code BF20", "Yes"],
-              ["November 27 to December 1", "Black Friday: BF20 continues", "Not guaranteed"],
+              ["November 20 to December 1", "Black Friday week: 20% off every gift set with code BF20", "Yes"],
+              ["December 2 and 3", "Regular prices, last days to order for Christmas", "Yes"],
+              ["December 4 to 25", "Gift card by email; parcels not guaranteed before the 24th", "Gift card: yes"],
               ["December 26 to January 4", "Boxing Week: 25% off sets with code BOXING25", "After the holidays"],
             ],
           },
@@ -563,12 +564,12 @@ export const JOURNAL: Record<Locale, Article[]> = {
             "Discounts come off our normal price, the one on the site all year. We don't raise prices ahead of a sale to make the saving look bigger.",
             "Every code says what it gives and when it ends, and it disappears when it ends.",
             "Our “buy 3, save 10%; buy 5, save 15%” tiers pause while a seasonal code runs, so the two never stack.",
-            "The Christmas cutoff is November 26. After that we say “not guaranteed” rather than hope.",
+            "The Christmas cutoff is December 3. After that we say “not guaranteed” rather than hope.",
           ],
         },
       ],
       faq: [
-        { q: "Can I use BF20 on a set I'm giving for Christmas?", a: "Yes, from November 20 to 26. Orders placed in that window are expected before Christmas." },
+        { q: "Can I use BF20 on a set I'm giving for Christmas?", a: "Yes, from November 20 to December 1. Every order in that window is expected before Christmas." },
         { q: "Does BF20 combine with the 3-item discount?", a: "No. The build-your-own-set tiers pause while a seasonal code is running, so you get one or the other, never both." },
         { q: "Will your prices go up before Black Friday?", a: "No. We don't raise prices before a sale to make a discount look bigger; the code comes off the price you can see today." },
       ],
@@ -625,7 +626,7 @@ export const JOURNAL: Record<Locale, Article[]> = {
       updated: "2026-10-02",
       title: "What to give your mother that she will actually use",
       answer:
-        "The gifts that get used are the ones with nothing to guess: no shade, no size, no scent, nothing to learn. A satin pillowcase at $9.99, a scalp massager at $29.99 or a cooling ice roller at $14.99 all pass that test. Our For Mom box is $107.99. If it is for Christmas, order by November 26 — delivery takes 2 to 4 weeks.",
+        "The gifts that get used are the ones with nothing to guess: no shade, no size, no scent, nothing to learn. A satin pillowcase at $9.99, a scalp massager at $29.99 or a cooling ice roller at $14.99 all pass that test. Our For Mom box is $107.99. If it is for Christmas, order by December 3 — delivery takes 2 to 3 weeks.",
       intro:
         "Beauty gifts fail for predictable reasons. The shade is wrong, the scent is not hers, the device needs a technique she has no interest in learning. Here is how to pick one that ends up on the nightstand instead of in a drawer.",
       blocks: [
@@ -663,7 +664,7 @@ export const JOURNAL: Record<Locale, Article[]> = {
       faq: [
         { q: "What if she already has everything?", a: "Replace something she uses daily with a nicer version. A satin pillowcase instead of a cotton one costs $9.99 and she will feel it the first night." },
         { q: "Is a beauty device a safe gift for someone in her sixties or seventies?", a: "Our devices are cosmetic, not medical. If she has a skin condition, is photosensitive or takes light-sensitising medication, ask her doctor first — and that is true at any age." },
-        { q: "When is the last day to order for Christmas?", a: "November 26. Delivery takes 2 to 4 weeks, so after that date we cannot promise it arrives in time, and we would rather say so than hope." },
+        { q: "When is the last day to order for Christmas?", a: "December 3. Delivery takes 2 to 3 weeks, so after that date we cannot promise it arrives in time, and we would rather say so than hope." },
       ],
       related: ["set-for-mom", "satin-pillowcase", "electric-scalp-massager", "facial-ice-roller"],
     },
@@ -672,7 +673,7 @@ export const JOURNAL: Record<Locale, Article[]> = {
       updated: "2026-10-03",
       title: "A beauty gift for your partner when you know nothing about beauty",
       answer:
-        "Pick something with no shade, no scent and no size, that works straight out of the box, and give it as time for themselves rather than as a fix. Our Éclat de Noël box at $75.99 (LED mask, sleep mask, spa headband and scrunchie) is the safe choice; the Cozy Night box at $41.99 is the option with no device at all. For Christmas, order by November 26: delivery takes 2 to 4 weeks.",
+        "Pick something with no shade, no scent and no size, that works straight out of the box, and give it as time for themselves rather than as a fix. Our Éclat de Noël box at $75.99 (LED mask, sleep mask, spa headband and scrunchie) is the safe choice; the Cozy Night box at $41.99 is the option with no device at all. For Christmas, order by December 3: delivery takes 2 to 3 weeks.",
       intro:
         "Plenty of beauty gifts are bought by people who never use beauty products themselves. That is fine. None of the rules below require knowing anything about skin care, and none of them involve guessing a shade.",
       blocks: [
@@ -699,7 +700,7 @@ export const JOURNAL: Record<Locale, Article[]> = {
         {
           h: "The practical part",
           ul: [
-            "Order by November 26 for Christmas. Delivery takes 2 to 4 weeks, and we would rather say so now than promise the 24th.",
+            "Order by December 3 for Christmas. Delivery takes 2 to 3 weeks, and we would rather say so now than promise the 24th.",
             "Have it shipped to yourself if you want to wrap it. It arrives in shipping packaging, not gift wrap.",
             "Shipping is free from $75. Unused items can be returned within 30 days.",
           ],
@@ -717,7 +718,7 @@ export const JOURNAL: Record<Locale, Article[]> = {
         { q: "Is an LED mask a safe gift?", a: "It is a cosmetic device, not a medical one. It is not for anyone who is pregnant, photosensitive, on light-sensitising medication or dealing with an active skin condition. If you are unsure, the Cozy Night or Silky Hair box has no device at all." },
         { q: "What if they already own a lot of skin care?", a: "Skip skin care and give them the evening instead. Cozy Night and Silky Hair do not overlap with anything already on a bathroom shelf." },
         { q: "Does it come gift-wrapped?", a: "No. It ships in ordinary shipping packaging. Have it delivered to your own address and wrap it yourself." },
-        { q: "When is the last day to order for Christmas?", a: "November 26. Delivery takes 2 to 4 weeks, so after that date we cannot promise it arrives in time." },
+        { q: "When is the last day to order for Christmas?", a: "December 3. Delivery takes 2 to 3 weeks, so after that date we cannot promise it arrives in time." },
       ],
       related: ["set-christmas-glow", "led-red-light-mask", "set-cozy-night", "set-silky-hair"],
     },
@@ -728,7 +729,7 @@ export const JOURNAL: Record<Locale, Article[]> = {
       updated: "2026-09-24",
       title: "Quand commander ses cadeaux beauté au Canada pour les recevoir avant Noël",
       answer:
-        "Pour une boutique qui expédie d'un entrepôt outre-mer, commandez d'ici la fin novembre. Chez CMAC Beauty, la date limite s'affiche dans la bannière de la page d'accueil et se calcule à partir de notre estimation la plus longue (3 à 5 jours ouvrables de préparation, puis 7 à 15 jours ouvrables de transport, soit environ 2 à 4 semaines).",
+        "Pour une boutique qui expédie d'un entrepôt outre-mer, commandez d'ici le début décembre. Chez CMAC Beauty, la date limite s'affiche dans la bannière de la page d'accueil et se calcule à partir de notre estimation la plus longue (3 à 5 jours ouvrables de préparation, puis 5 à 10 jours ouvrables de transport, soit environ 2 à 3 semaines).",
       intro:
         "Chaque décembre, la même histoire : le cadeau était parfait, la livraison était en retard. Voici comment calculer à rebours à partir du 24 décembre, au lieu d'espérer.",
       blocks: [
@@ -737,7 +738,7 @@ export const JOURNAL: Record<Locale, Article[]> = {
           table: {
             head: ["D'où part le colis", "Transport réaliste", "Commander d'ici"],
             rows: [
-              ["Entrepôt outre-mer (la plupart des outils de beauté en ligne, dont les nôtres)", "2 à 4 semaines porte à porte", "Fin novembre"],
+              ["Entrepôt outre-mer (la plupart des outils de beauté en ligne, dont les nôtres)", "2 à 3 semaines porte à porte", "Début décembre"],
               ["Entrepôt canadien, poste régulière", "3 à 8 jours ouvrables", "Vers le 12 au 15 décembre"],
               ["Entrepôt canadien, express", "1 à 3 jours ouvrables", "Vers le 19 au 20 décembre"],
             ],
@@ -802,7 +803,7 @@ export const JOURNAL: Record<Locale, Article[]> = {
           p: [
             "Les prix des concurrents ci-dessus ont été relevés sur Amazon.ca le 28 septembre 2026, sur la recherche « led red light therapy face mask ». Les prix bougent : prenez-le comme une photo à un instant donné et vérifiez avant d'acheter.",
             "On n'est pas moins cher parce que l'appareil est moins bon. On est moins cher à cause de l'endroit où il est vendu. Un vendeur sur une place de marché paie environ 15 % de commission en beauté, plus l'expédition à l'unité, plus de la publicité pour rester visible tout court : près du tiers du prix est parti avant la moindre marge. Nous, on paie les frais de carte et on expédie directement, alors le même type d'appareil se retrouve à 59,99 $ et il nous reste une marge saine. C'est toute l'astuce, et il n'y en a pas de deuxième.",
-            "La contrepartie est honnête, et c'est le délai. Le nôtre prend de 2 à 4 semaines, parce qu'il part de l'entrepôt du fournisseur et non d'un entrepôt canadien. S'il vous le faut cette semaine, payez la prime de la place de marché : c'est exactement ce qu'elle achète.",
+            "La contrepartie est honnête, et c'est le délai. Le nôtre prend de 2 à 3 semaines, parce qu'il part de l'entrepôt du fournisseur et non d'un entrepôt canadien. S'il vous le faut cette semaine, payez la prime de la place de marché : c'est exactement ce qu'elle achète.",
           ],
         },
         {
@@ -950,7 +951,7 @@ export const JOURNAL: Record<Locale, Article[]> = {
         {
           h: "Commander à temps",
           p: [
-            `Prévoyez environ ${SHIPPING.totalWeeks.min} à ${SHIPPING.totalWeeks.max} semaines entre la commande et la livraison au Canada. Pour Noël, ça veut dire commander vers la fin novembre ; la date exacte s'affiche dans la bannière de la page d'accueil à l'automne.`,
+            `Prévoyez environ ${SHIPPING.totalWeeks.min} à ${SHIPPING.totalWeeks.max} semaines entre la commande et la livraison au Canada. Pour Noël, ça veut dire commander vers le début décembre ; la date exacte s'affiche dans la bannière de la page d'accueil à l'automne.`,
           ],
         },
       ],
@@ -1002,7 +1003,7 @@ export const JOURNAL: Record<Locale, Article[]> = {
         {
           h: "Où on se situe, puisque vous êtes sur notre site",
           p: [
-            "On est une petite boutique de L'Assomption, au Québec. Notre masque LED est à 59,99 $, et le 28 septembre 2026 le masque complet le moins cher de la première page d'Amazon.ca était à 89,99 $, la plupart des fiches se situant entre 129,99 $ et 169,99 $. On est moins cher à cause du chemin parcouru, pas de la quincaillerie, et la contrepartie honnête c'est le délai : le nôtre prend de 2 à 4 semaines parce qu'il part de l'entrepôt du fournisseur.",
+            "On est une petite boutique de L'Assomption, au Québec. Notre masque LED est à 59,99 $, et le 28 septembre 2026 le masque complet le moins cher de la première page d'Amazon.ca était à 89,99 $, la plupart des fiches se situant entre 129,99 $ et 169,99 $. On est moins cher à cause du chemin parcouru, pas de la quincaillerie, et la contrepartie honnête c'est le délai : le nôtre prend de 2 à 3 semaines parce qu'il part de l'entrepôt du fournisseur.",
             "On n'a pas non plus des centaines d'avis, parce que seuls les acheteurs vérifiés peuvent en laisser un et qu'on est nouveaux. Vous avez le droit de nous le reprocher. On préfère le dire plutôt que d'en acheter.",
           ],
         },
@@ -1020,7 +1021,7 @@ export const JOURNAL: Record<Locale, Article[]> = {
       updated: "2026-09-29",
       title: "Cadeaux beauté à moins de 25 $ et de 50 $ au Canada, pour l'échange de cadeaux du bureau",
       answer:
-        `Pour un échange de cadeaux au Canada, 25 $ achète un bon outil beauté (chez CMAC Beauty, un rouleau de glace à 14,99 $, un bonnet en satin à 16,99 $ ou un ensemble boucles sans chaleur à 24,99 $) et 50 $ achète un coffret complet, comme la boîte Soirée douillette à 41,99 $ ou le coffret Cheveux soyeux à 45,99 $. Commandez avant le 26 novembre pour une livraison avant Noël, et regroupez tout l'échange dans une seule commande : la livraison est gratuite dès ${FREE_FR}.`,
+        `Pour un échange de cadeaux au Canada, 25 $ achète un bon outil beauté (chez CMAC Beauty, un rouleau de glace à 14,99 $, un bonnet en satin à 16,99 $ ou un ensemble boucles sans chaleur à 24,99 $) et 50 $ achète un coffret complet, comme la boîte Soirée douillette à 41,99 $ ou le coffret Cheveux soyeux à 45,99 $. Commandez avant le 3 décembre pour une livraison avant Noël, et regroupez tout l'échange dans une seule commande : la livraison est gratuite dès ${FREE_FR}.`,
       intro:
         "L'échange de cadeaux du bureau vient avec un budget, une date limite et une collègue dont on ne connaît pas le type de peau. Les outils règlent ce dernier problème : aucune teinte à deviner, aucun parfum qui déplaît, aucun ingrédient qui irrite. Voici ce que chaque budget permet vraiment, avec les prix relevés le 29 septembre 2026.",
       blocks: [
@@ -1064,7 +1065,7 @@ export const JOURNAL: Record<Locale, Article[]> = {
         {
           h: "La date limite",
           p: [
-            "Nos colis prennent environ 2 à 4 semaines, porte à porte, parce qu'ils partent de l'entrepôt du fournisseur. La dernière date sûre pour commander pour Noël est le 26 novembre. Après, on ne peut plus promettre le 24, et on ne fera pas semblant.",
+            "Nos colis prennent environ 2 à 3 semaines, porte à porte, parce qu'ils partent de l'entrepôt du fournisseur. La dernière date sûre pour commander pour Noël est le 3 décembre. Après, on ne peut plus promettre le 24, et on ne fera pas semblant.",
           ],
         },
       ],
@@ -1186,7 +1187,7 @@ export const JOURNAL: Record<Locale, Article[]> = {
       updated: "2026-09-29",
       title: "Vendredi fou 2026 au Canada : ce qui arrive avant Noël, et comment repérer un faux rabais",
       answer:
-        "Chez CMAC Beauty, la semaine du Vendredi fou va du 20 novembre au 1er décembre 2026 : 20 % de rabais sur tous les coffrets avec le code BF20. Les commandes passées d'ici le 26 novembre devraient arriver avant Noël, puisque la livraison prend de 2 à 4 semaines ; à partir du 27 novembre, le rabais continue mais la livraison avant Noël n'est plus garantie. L'après-Noël va du 26 décembre au 4 janvier, avec 25 % de rabais sur les coffrets grâce au code BOXING25.",
+        "Chez CMAC Beauty, la semaine du Vendredi fou va du 20 novembre au 1er décembre 2026 : 20 % de rabais sur tous les coffrets avec le code BF20. Toute la semaine tombe avant notre date limite de Noël, le 3 décembre (la livraison prend de 2 à 3 semaines) : chaque commande BF20 devrait arriver avant Noël. L'après-Noël va du 26 décembre au 4 janvier, avec 25 % de rabais sur les coffrets grâce au code BOXING25.",
       intro:
         "Le Vendredi fou, c'est la semaine de l'année où l'on voit le plus de rabais maquillés et de cadeaux qui arrivent le 28 décembre. Voici notre calendrier, avec le calcul de livraison déjà fait, et les vérifications qui séparent un vrai rabais d'un faux.",
       blocks: [
@@ -1196,8 +1197,9 @@ export const JOURNAL: Record<Locale, Article[]> = {
             head: ["Dates", "Quoi", "Avant Noël ?"],
             rows: [
               ["Jusqu'au 19 novembre", `Prix habituels, livraison gratuite dès ${FREE_FR}`, "Oui"],
-              ["Du 20 au 26 novembre", "Semaine du Vendredi fou : 20 % de rabais sur tous les coffrets avec le code BF20", "Oui"],
-              ["Du 27 novembre au 1er décembre", "Vendredi fou : BF20 continue", "Non garanti"],
+              ["Du 20 novembre au 1er décembre", "Semaine du Vendredi fou : 20 % de rabais sur tous les coffrets avec le code BF20", "Oui"],
+              ["2 et 3 décembre", "Prix habituels, derniers jours pour commander pour Noël", "Oui"],
+              ["Du 4 au 25 décembre", "Carte-cadeau par courriel ; colis non garantis avant le 24", "Carte-cadeau : oui"],
               ["Du 26 décembre au 4 janvier", "Après-Noël : 25 % de rabais sur les coffrets avec le code BOXING25", "Après les Fêtes"],
             ],
           },
@@ -1217,12 +1219,12 @@ export const JOURNAL: Record<Locale, Article[]> = {
             "Nos rabais s'appliquent sur notre prix habituel, celui du site toute l'année. On n'augmente pas nos prix avant une vente pour faire paraître l'économie plus grosse.",
             "Chaque code dit ce qu'il donne et quand il se termine, et il disparaît à la fin.",
             "Nos paliers « 3 articles −10 %, 5 articles −15 % » sont suspendus pendant un code saisonnier : les deux ne se cumulent jamais.",
-            "La date limite de Noël est le 26 novembre. Après, on écrit « non garanti » plutôt que d'espérer.",
+            "La date limite de Noël est le 3 décembre. Après, on écrit « non garanti » plutôt que d'espérer.",
           ],
         },
       ],
       faq: [
-        { q: "Puis-je utiliser BF20 sur un coffret à offrir à Noël ?", a: "Oui, du 20 au 26 novembre. Les commandes passées pendant cette période devraient arriver avant Noël." },
+        { q: "Puis-je utiliser BF20 sur un coffret à offrir à Noël ?", a: "Oui, du 20 novembre au 1er décembre. Chaque commande passée pendant cette période devrait arriver avant Noël." },
         { q: "BF20 se combine-t-il avec le rabais de 3 articles ?", a: "Non. Les paliers « Compose ta trousse » sont suspendus pendant un code saisonnier : c'est l'un ou l'autre, jamais les deux." },
         { q: "Vos prix vont-ils monter avant le Vendredi fou ?", a: "Non. On n'augmente pas nos prix avant une vente pour faire paraître un rabais plus gros ; le code s'applique sur le prix que vous voyez aujourd'hui." },
       ],
@@ -1279,7 +1281,7 @@ export const JOURNAL: Record<Locale, Article[]> = {
       updated: "2026-10-02",
       title: "Quoi offrir à sa mère pour que ça serve vraiment",
       answer:
-        "Les cadeaux qui servent sont ceux où il n'y a rien à deviner : pas de teinte, pas de taille, pas de parfum, rien à apprendre. Une taie d'oreiller en satin à 9,99 $, un masseur de cuir chevelu à 29,99 $ ou un rouleau de glace à 14,99 $ passent tous le test. Notre coffret Pour maman est à 107,99 $. Pour Noël, commandez avant le 26 novembre : la livraison prend de 2 à 4 semaines.",
+        "Les cadeaux qui servent sont ceux où il n'y a rien à deviner : pas de teinte, pas de taille, pas de parfum, rien à apprendre. Une taie d'oreiller en satin à 9,99 $, un masseur de cuir chevelu à 29,99 $ ou un rouleau de glace à 14,99 $ passent tous le test. Notre coffret Pour maman est à 107,99 $. Pour Noël, commandez avant le 3 décembre : la livraison prend de 2 à 3 semaines.",
       intro:
         "Les cadeaux beauté ratent pour des raisons prévisibles. La teinte n'est pas la bonne, le parfum n'est pas le sien, l'appareil exige une technique qu'elle n'a aucune envie d'apprendre. Voici comment en choisir un qui finit sur la table de chevet plutôt que dans un tiroir.",
       blocks: [
@@ -1317,7 +1319,7 @@ export const JOURNAL: Record<Locale, Article[]> = {
       faq: [
         { q: "Et si elle a déjà tout ?", a: "Remplacez par une plus belle version quelque chose qu'elle utilise tous les jours. Une taie en satin au lieu du coton coûte 9,99 $ et elle le sentira dès la première nuit." },
         { q: "Un appareil beauté, est-ce un bon cadeau pour quelqu'un dans la soixantaine ou la soixante-dizaine ?", a: "Nos appareils sont cosmétiques, pas médicaux. Si elle a une condition de peau, est photosensible ou prend un médicament photosensibilisant, demandez d'abord à son médecin — et c'est vrai à tout âge." },
-        { q: "Quelle est la dernière date pour commander pour Noël ?", a: "Le 26 novembre. La livraison prend de 2 à 4 semaines, alors après cette date on ne peut pas promettre que ça arrive à temps, et on préfère le dire plutôt que d'espérer." },
+        { q: "Quelle est la dernière date pour commander pour Noël ?", a: "Le 3 décembre. La livraison prend de 2 à 3 semaines, alors après cette date on ne peut pas promettre que ça arrive à temps, et on préfère le dire plutôt que d'espérer." },
       ],
       related: ["set-for-mom", "satin-pillowcase", "electric-scalp-massager", "facial-ice-roller"],
     },
@@ -1326,7 +1328,7 @@ export const JOURNAL: Record<Locale, Article[]> = {
       updated: "2026-10-03",
       title: "Un cadeau beauté pour sa blonde (ou son chum), quand on n'y connaît rien",
       answer:
-        "Choisissez quelque chose sans teinte, sans parfum et sans taille, qui fonctionne dès la sortie de la boîte, et offrez-le comme du temps pour soi plutôt que comme une correction. Notre coffret Éclat de Noël à 75,99 $ (masque DEL, masque de nuit, bandeau spa et chouchou) est le choix sûr ; la boîte Soirée douillette à 41,99 $ est l'option sans aucun appareil. Pour Noël, commandez avant le 26 novembre : la livraison prend de 2 à 4 semaines.",
+        "Choisissez quelque chose sans teinte, sans parfum et sans taille, qui fonctionne dès la sortie de la boîte, et offrez-le comme du temps pour soi plutôt que comme une correction. Notre coffret Éclat de Noël à 75,99 $ (masque DEL, masque de nuit, bandeau spa et chouchou) est le choix sûr ; la boîte Soirée douillette à 41,99 $ est l'option sans aucun appareil. Pour Noël, commandez avant le 3 décembre : la livraison prend de 2 à 3 semaines.",
       intro:
         "Beaucoup de cadeaux beauté sont achetés par des gens qui n'utilisent eux-mêmes aucun produit de beauté. Ce n'est pas un problème. Aucune des règles ci-dessous ne demande de connaître les soins de la peau, et aucune ne demande de deviner une teinte.",
       blocks: [
@@ -1353,7 +1355,7 @@ export const JOURNAL: Record<Locale, Article[]> = {
         {
           h: "Le côté pratique",
           ul: [
-            "Pour Noël, commandez avant le 26 novembre. La livraison prend de 2 à 4 semaines, et on préfère vous le dire maintenant plutôt que de promettre le 24.",
+            "Pour Noël, commandez avant le 3 décembre. La livraison prend de 2 à 3 semaines, et on préfère vous le dire maintenant plutôt que de promettre le 24.",
             "Faites-le livrer chez vous si vous voulez l'emballer. Il arrive dans un emballage d'expédition, pas dans du papier cadeau.",
             "Livraison gratuite dès 75 $. Les articles non utilisés peuvent être retournés dans les 30 jours.",
           ],
@@ -1371,7 +1373,7 @@ export const JOURNAL: Record<Locale, Article[]> = {
         { q: "Un masque DEL, est-ce un cadeau sans risque ?", a: "C'est un appareil cosmétique, pas un appareil médical. Il ne convient pas aux personnes enceintes, photosensibles, sous médicament photosensibilisant ou avec une condition de peau active. Dans le doute, les coffrets Soirée douillette et Cheveux soyeux ne contiennent aucun appareil." },
         { q: "Et si elle (ou il) a déjà plein de produits de soin ?", a: "Laissez tomber les soins et offrez plutôt la soirée. Soirée douillette et Cheveux soyeux ne font doublon avec rien de ce qui est déjà sur la tablette de la salle de bain." },
         { q: "Est-ce que c'est emballé pour offrir ?", a: "Non. Le colis arrive dans un emballage d'expédition ordinaire. Faites-le livrer à votre adresse et emballez-le vous-même." },
-        { q: "Quelle est la dernière date pour commander pour Noël ?", a: "Le 26 novembre. La livraison prend de 2 à 4 semaines, alors après cette date on ne peut pas promettre que ça arrive à temps." },
+        { q: "Quelle est la dernière date pour commander pour Noël ?", a: "Le 3 décembre. La livraison prend de 2 à 3 semaines, alors après cette date on ne peut pas promettre que ça arrive à temps." },
       ],
       related: ["set-christmas-glow", "led-red-light-mask", "set-cozy-night", "set-silky-hair"],
     },
