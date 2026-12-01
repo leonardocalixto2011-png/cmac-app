@@ -3,6 +3,7 @@ import { prisma } from "./prisma";
 import { shippingCentsForTier, type Tier } from "./loyalty-rules";
 import { applyBundle } from "./bundle";
 import { NEW_YEAR_PICKS, SET_CONTENTS, SET_TAG } from "./sets";
+import { isRetired } from "./retire";
 
 export type ProductOptionValue = {
   value: string;
@@ -129,7 +130,7 @@ const catalog = unstable_cache(
 );
 
 export async function listProducts(collection?: CollectionHandle): Promise<ProductView[]> {
-  const products = await catalog();
+  const products = (await catalog()).filter((p) => !isRetired(p.slug));
   // Unlisted pieces are reached from their own collection only: never in the shop, feeds, sitemap or llms.txt.
   const listed = products.filter((p) => !p.tags.includes(UNLISTED_TAG));
   if (!collection) return listed;
@@ -142,7 +143,7 @@ export async function listProducts(collection?: CollectionHandle): Promise<Produ
 }
 
 export async function getProduct(slug: string): Promise<ProductView | null> {
-  return (await catalog()).find((p) => p.slug === slug) ?? null;
+  return isRetired(slug) ? null : ((await catalog()).find((p) => p.slug === slug) ?? null);
 }
 
 export type SetComponentView = {
@@ -225,7 +226,7 @@ export async function validateCart(
   const out: ValidatedLine[] = [];
   for (const line of lines) {
     const p = bySlug.get(line.slug);
-    if (!p) throw new Error("PRODUCT_UNAVAILABLE");
+    if (!p || isRetired(p.slug)) throw new Error("PRODUCT_UNAVAILABLE");
     const qty = Math.max(1, Math.min(10, Math.round(line.qty)));
     const opts = Array.isArray(p.options) ? (p.options as ProductOption[]) : [];
 
@@ -330,7 +331,7 @@ export async function restoreCartLines(reference: string) {
   const out = [];
   for (const l of lines) {
     const p = products.find((x) => x.slug === l.slug);
-    if (!p) continue;
+    if (!p || isRetired(p.slug)) continue;
     const opts = Array.isArray(p.options) ? (p.options as ProductOption[]) : [];
     const selected = l.selected ?? {};
     const optionLabelsFr: Record<string, string> = {};

@@ -18,6 +18,7 @@ import { BRAND } from "./brand";
 import { prisma } from "./prisma";
 import { UNLISTED_TAG, orderItems, type ShippingAddress } from "./shop";
 import { SET_CONTENTS, SET_TAG } from "./sets";
+import { isRetired } from "./retire";
 import { mailingAddress } from "./integrations";
 import { promoToMention } from "./promos";
 import { deliveryWindow } from "./drops";
@@ -318,7 +319,7 @@ async function relatedProducts(d: OrderEmailData): Promise<CardProduct[]> {
     const want = new Set(rows.filter((r) => bought.has(r.slug)).flatMap((r) => r.tags.filter((t) => !GENERIC_TAGS.has(t))));
     if (!want.size) return [];
     return rows
-      .filter((r) => !bought.has(r.slug) && !r.tags.includes(UNLISTED_TAG) && r.tags.some((t) => want.has(t)))
+      .filter((r) => !bought.has(r.slug) && !isRetired(r.slug) && !r.tags.includes(UNLISTED_TAG) && r.tags.some((t) => want.has(t)))
       .sort((a, b) => Number(b.tags.includes(SET_TAG)) - Number(a.tags.includes(SET_TAG)) || b.priceCents - a.priceCents)
       .slice(0, 3)
       .map((r) => ({

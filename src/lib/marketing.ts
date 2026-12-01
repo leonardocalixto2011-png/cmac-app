@@ -17,6 +17,7 @@ import { HOME_SETS, SET_TAG } from "./sets";
 import { C, SANS, SERIF, emailImage, esc } from "./email-kit";
 import { marketingFooter, renderBirthday, renderConfirmRequest, renderWelcome, type CardProduct } from "./email-templates";
 import { formatMoneyFromCents } from "./utils";
+import { isRetired } from "./retire";
 
 export function unsubscribeUrl(token: string): string {
   return `${siteUrl()}/newsletter/unsubscribe?token=${encodeURIComponent(token)}`;
@@ -56,7 +57,7 @@ export async function sendConfirmRequest(to: string, locale: Locale, confirmToke
 /** Three "where to begin" cards: the first two homepage sets, then the first single product. */
 export async function welcomeProducts(locale: Locale): Promise<CardProduct[]> {
   try {
-    const rows = await prisma.product.findMany({ where: { active: true }, orderBy: { sortOrder: "asc" } });
+    const rows = (await prisma.product.findMany({ where: { active: true }, orderBy: { sortOrder: "asc" } })).filter((r) => !isRetired(r.slug));
     const sets = HOME_SETS.map((slug) => rows.find((r) => r.slug === slug)).filter((r): r is (typeof rows)[number] => Boolean(r));
     const single = rows.find((r) => !r.tags.includes(SET_TAG));
     return [...sets.slice(0, 2), ...(single ? [single] : [])].map((r) => ({
