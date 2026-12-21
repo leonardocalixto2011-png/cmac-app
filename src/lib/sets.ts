@@ -140,6 +140,21 @@ export const NEW_YEAR_PICKS = [
   "gel-manicure-gloves",
 ] as const;
 
+/**
+ * The Valentine page, in order: things you give a partner or a friend, no shade to guess.
+ * Only products with a photo that passes gridReady.
+ */
+export const VALENTINE_PICKS = [
+  "set-bestie-duo",
+  "set-midnight-glow",
+  "satin-beauty-sleep-set",
+  "led-red-light-mask",
+  "set-pink-pop",
+  "under-eye-glow-wand",
+  "electric-scalp-massager",
+  "set-full-ritual",
+] as const;
+
 /** The three sets on the homepage, in order. */
 export const HOME_SETS = ["set-christmas-glow", "set-full-ritual", "set-midnight-glow"] as const;
 

@@ -2,7 +2,7 @@ import { unstable_cache } from "next/cache";
 import { prisma } from "./prisma";
 import { shippingCentsForTier, type Tier } from "./loyalty-rules";
 import { applyBundle } from "./bundle";
-import { NEW_YEAR_PICKS, SET_CONTENTS, SET_TAG } from "./sets";
+import { NEW_YEAR_PICKS, VALENTINE_PICKS, SET_CONTENTS, SET_TAG } from "./sets";
 import { isRetired } from "./retire";
 
 export type ProductOptionValue = {
@@ -35,7 +35,7 @@ export type ProductView = {
   active: boolean;
 };
 
-export const COLLECTIONS = ["devices", "christmas", "new-year", "gifts", "sets", "hair", "nails", "body", "men", "cozy", "chantelle", "glow", "sculpt", "cool", "essentials", "the-ritual"] as const;
+export const COLLECTIONS = ["devices", "christmas", "new-year", "valentines", "gifts", "sets", "hair", "nails", "body", "men", "cozy", "chantelle", "glow", "sculpt", "cool", "essentials", "the-ritual"] as const;
 export type CollectionHandle = (typeof COLLECTIONS)[number];
 export const UNLISTED_TAG = "chantelle";
 
@@ -137,6 +137,7 @@ export async function listProducts(collection?: CollectionHandle): Promise<Produ
   // "the-ritual" = every single product (bundles excluded); the others are tag-based.
   if (collection === "the-ritual") return listed.filter((p) => !p.tags.includes(SET_TAG));
   if (collection === "new-year") return NEW_YEAR_PICKS.flatMap((slug) => products.filter((p) => p.slug === slug));
+  if (collection === "valentines") return VALENTINE_PICKS.flatMap((slug) => products.filter((p) => p.slug === slug));
   // "gifts" reads the singular "gift" tag used on products.
   const tag = collection === "gifts" ? "gift" : collection;
   return products.filter((p) => p.tags.includes(tag));
