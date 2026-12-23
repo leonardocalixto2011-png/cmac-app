@@ -722,6 +722,54 @@ export const JOURNAL: Record<Locale, Article[]> = {
       ],
       related: ["set-christmas-glow", "led-red-light-mask", "set-cozy-night", "set-silky-hair"],
     },
+    {
+      slug: "first-at-home-beauty-device-canada",
+      updated: "2026-12-23",
+      title: "Your first at-home beauty device: which one to buy in Boxing Week, and which to skip",
+      answer:
+        "Buy the device that fits a moment you already have, not the most impressive one. For most beginners that is a sonic cleansing brush ($27.99, one minute at the sink) or an LED mask ($59.99, ten minutes lying down). Leave microcurrent ($89.99) for later: it needs conductive gel and several sessions a week. At CMAC Beauty, Boxing Week runs December 26 to January 4, with 25% off sets using code BOXING25.",
+      intro:
+        "The week after Christmas is when people spend gift money on themselves, often on a device that ends up in a drawer by February. Here is how to choose a first one you will still be using, written by a small Québec shop that sells all of the devices below.",
+      blocks: [
+        {
+          h: "Start from the moment, not the technology",
+          table: {
+            head: ["The moment you already have", "Device", "Time it asks for", "Our price (CAD)"],
+            rows: [
+              ["Washing your face", "Sonic silicone cleansing brush", "About 1 minute, with your usual cleanser", "$27.99"],
+              ["Lying down with a podcast", "LED red light mask", "10 minutes, starting with 3 evenings a week", "$59.99"],
+              ["Putting on eye cream", "Under-eye glow wand", "1 to 2 minutes per side", "$44.99"],
+              ["Watching a show", "EMS V-roller for the jaw and cheeks", "5 minutes, 3 to 5 times a week, on damp skin", "$44.99"],
+              ["Unwinding before bed", "Electric scalp massager", "A few minutes, no product needed", "$29.99"],
+              ["A routine you already keep", "Microcurrent device", "5 minutes, 3 to 5 times a week, always with conductive gel", "$89.99"],
+            ],
+          },
+        },
+        {
+          h: "What Boxing Week changes, with the math done",
+          p: [
+            "From December 26 to January 4, code BOXING25 takes 25% off our sets. The 7 AM Reset (ice roller, under-eye wand, headband, scrunchie and cleansing puff) goes from $69.99 to $52.49. The Midnight Glow Ritual (sonic brush, LED mask and a 4-piece satin sleep set) goes from $104.99 to $78.74.",
+            "Count shipping too: it is a flat $9.99, and free from $75. If you only want one device, buy only one device. A set is a better deal only if you would use most of what is in it.",
+            "Nothing arrives the same week. Delivery takes 2 to 3 weeks, so an order placed on December 26 should reach you around mid-January.",
+          ],
+        },
+        {
+          h: "Check these before you pay",
+          ul: [
+            "Who should not use it. LED masks are not for anyone who is pregnant, photosensitive, on light-sensitizing medication or dealing with an active skin condition. With a pacemaker or another implanted electronic device, skip the EMS roller, the microcurrent device, the under-eye wand and the scalp massager. Epilepsy rules out the first three, and metal implants in the face rule out EMS and microcurrent. Read the full list on the product page, and ask your doctor if in doubt.",
+            "What it needs that is not in the box. Microcurrent does not work on dry skin: budget for a water-based conductive gel and for buying it again.",
+            "The return rule. Ours is 30 days on unused items, and hygiene items such as the cleansing brush must be unopened. You cannot try a device for a month and send it back, so choose for your habits, not for your resolutions.",
+            "The promise. These are cosmetic tools that change how skin looks, not medical devices. A listing that says it treats acne or erases wrinkles is telling you about the seller.",
+          ],
+        },
+      ],
+      faq: [
+        { q: "What is the best first beauty device for a beginner?", a: "The one with the least to learn. A sonic cleansing brush replaces a step you already do and takes about a minute. If you would rather do nothing at all, an LED mask asks for ten minutes lying down with your eyes closed." },
+        { q: "Should I start with a microcurrent device?", a: "Usually not. It needs conductive gel every time and three to five sessions a week, and the look it gives is temporary. It suits someone who already keeps a routine." },
+        { q: "Can I use a CMAC gift card and BOXING25 on the same order?", a: "No. Checkout accepts one gift card or one code per order. If you have both, use whichever takes more off. Our gift cards don't expire, so the card can wait for a later order." },
+      ],
+      related: ["led-red-light-mask", "sonic-silicone-cleansing-brush", "under-eye-glow-wand", "ems-sculpting-v-roller", "set-7am-reset", "set-midnight-glow"],
+    },
   ],
   fr: [
     {
@@ -1376,6 +1424,54 @@ export const JOURNAL: Record<Locale, Article[]> = {
         { q: "Quelle est la dernière date pour commander pour Noël ?", a: "Le 3 décembre. La livraison prend de 2 à 3 semaines, alors après cette date on ne peut pas promettre que ça arrive à temps." },
       ],
       related: ["set-christmas-glow", "led-red-light-mask", "set-cozy-night", "set-silky-hair"],
+    },
+    {
+      slug: "first-at-home-beauty-device-canada",
+      updated: "2026-12-23",
+      title: "Premier appareil de beauté à la maison : lequel acheter dans l'après-Noël, et lequel laisser de côté",
+      answer:
+        "Achetez l'appareil qui entre dans un moment que vous avez déjà, pas le plus impressionnant. Pour la plupart des débutants, c'est une brosse nettoyante sonique (27,99 $, une minute au lavabo) ou un masque DEL (59,99 $, dix minutes sans bouger). Gardez le microcourant (89,99 $) pour plus tard : il demande un gel conducteur et plusieurs séances par semaine. Chez CMAC Beauty, la vente d'après-Noël va du 26 décembre au 4 janvier : 25 % de rabais sur les coffrets avec le code BOXING25.",
+      intro:
+        "La semaine après Noël, on dépense l'argent reçu en cadeau, souvent pour un appareil qui dort dans un tiroir en février. Voici comment choisir un premier appareil que vous utiliserez encore au printemps, par une petite boutique québécoise qui vend tous ceux du tableau.",
+      blocks: [
+        {
+          h: "Partez du moment, pas de la technologie",
+          table: {
+            head: ["Le moment que vous avez déjà", "Appareil", "Temps demandé", "Notre prix (CA)"],
+            rows: [
+              ["Vous vous lavez le visage", "Brosse nettoyante sonique en silicone", "Environ 1 minute, avec votre nettoyant habituel", "27,99 $"],
+              ["Vous écoutez un balado, étendu", "Masque DEL lumière rouge", "10 minutes, 3 soirs par semaine pour commencer", "59,99 $"],
+              ["Vous mettez votre crème pour les yeux", "Baguette éclat contour des yeux", "1 à 2 minutes par côté", "44,99 $"],
+              ["Vous regardez une série", "Rouleau EMS en V pour la mâchoire et les joues", "5 minutes, 3 à 5 fois par semaine, sur peau humide", "44,99 $"],
+              ["Vous décrochez avant de dormir", "Masseur électrique pour le cuir chevelu", "Quelques minutes, sans aucun produit", "29,99 $"],
+              ["Vous tenez déjà une routine", "Appareil à microcourant", "5 minutes, 3 à 5 fois par semaine, toujours avec un gel conducteur", "89,99 $"],
+            ],
+          },
+        },
+        {
+          h: "Ce que l'après-Noël change, calculs faits",
+          p: [
+            "Du 26 décembre au 4 janvier, le code BOXING25 enlève 25 % sur nos coffrets. Le Reset de 7 h (rouleau de glace, baguette contour des yeux, bandeau, chouchou et houppette) passe de 69,99 $ à 52,49 $. Le Rituel Éclat de minuit (brosse sonique, masque DEL et ensemble sommeil en satin de 4 pièces) passe de 104,99 $ à 78,74 $.",
+            "Comptez aussi la livraison : 9,99 $ partout au Canada, gratuite dès 75 $. Si vous voulez un seul appareil, achetez un seul appareil. Un coffret vaut la peine seulement si vous allez utiliser presque tout ce qu'il contient.",
+            "Rien n'arrive la même semaine. La livraison prend de 2 à 3 semaines : une commande passée le 26 décembre devrait arriver vers la mi-janvier.",
+          ],
+        },
+        {
+          h: "À vérifier avant de payer",
+          ul: [
+            "À qui l'appareil ne convient pas. Le masque DEL est déconseillé aux personnes enceintes, photosensibles, sous médicament photosensibilisant ou avec une condition de peau active. Avec un stimulateur cardiaque ou un autre appareil électronique implanté, oubliez le rouleau EMS, le microcourant, la baguette contour des yeux et le masseur pour le cuir chevelu. L'épilepsie exclut les trois premiers, et des implants métalliques au visage excluent l'EMS et le microcourant. Lisez la liste complète sur la page du produit et, dans le doute, demandez à votre médecin.",
+            "Ce qui n'est pas dans la boîte. Le microcourant ne fonctionne pas sur peau sèche : prévoyez un gel conducteur à base d'eau, et son rachat.",
+            "La règle de retour. Chez nous, c'est 30 jours pour les articles non utilisés, et les articles d'hygiène comme la brosse nettoyante doivent être encore scellés. On ne peut pas essayer un appareil un mois puis le renvoyer : choisissez selon vos habitudes, pas selon vos résolutions.",
+            "La promesse. Ce sont des outils cosmétiques qui changent l'apparence de la peau, pas des appareils médicaux. Une annonce qui dit traiter l'acné ou effacer les rides vous renseigne surtout sur le vendeur.",
+          ],
+        },
+      ],
+      faq: [
+        { q: "Quel est le meilleur premier appareil de beauté pour débuter ?", a: "Celui qui demande le moins d'apprentissage. Une brosse nettoyante sonique remplace une étape que vous faites déjà et prend environ une minute. Si vous préférez ne rien faire du tout, le masque DEL demande dix minutes étendu, les yeux fermés." },
+        { q: "Est-ce qu'on devrait commencer par le microcourant ?", a: "En général, non. Il faut du gel conducteur chaque fois et de trois à cinq séances par semaine, et l'effet sur l'apparence est temporaire. Il convient à quelqu'un qui tient déjà une routine." },
+        { q: "Peut-on utiliser une carte-cadeau CMAC et le code BOXING25 dans la même commande ?", a: "Non. Le paiement accepte une seule carte-cadeau ou un seul code par commande. Si vous avez les deux, prenez celui qui enlève le plus. Nos cartes-cadeaux n'expirent pas : la carte peut attendre une prochaine commande." },
+      ],
+      related: ["led-red-light-mask", "sonic-silicone-cleansing-brush", "under-eye-glow-wand", "ems-sculpting-v-roller", "set-7am-reset", "set-midnight-glow"],
     },
   ],
 };
